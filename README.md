@@ -31,7 +31,7 @@ L’application compagnon iPhone et Android est distribuée séparément de ce d
 
 Pour signaler un problème, indiquez la référence de la carte, le fichier firmware et sa version, puis les étapes pour reproduire le problème. Pour proposer un tableau de bord, joignez un aperçu, renseignez le format d’écran et précisez l’origine des images utilisées. Les propositions de faisceau doivent renvoyer au schéma constructeur et indiquer les essais réalisés.
 
-Le régime de licence des fichiers RIDENOVA sera précisé par le mainteneur. Les dépendances tierces gardent leurs propres licences et mentions d’origine.
+Le firmware RIDENOVA R1 est soumis aux conditions du fichier [LICENCE.md](LICENCE.md) : usage personnel et non commercial, vente soumise à l’accord préalable du fondateur. Les dépendances tierces gardent leurs propres licences et mentions d’origine.
 
 ## Soutenir le projet
 
