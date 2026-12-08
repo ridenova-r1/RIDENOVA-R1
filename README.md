@@ -27,6 +27,14 @@ Les numéros de version ci-dessus sont ceux des fichiers d’origine. Les source
 
 L’application compagnon iPhone et Android est distribuée séparément de ce dépôt. Retrouvez les annonces de disponibilité sur le [site RIDENOVA](https://ridenova-r1.com/#logiciels).
 
+## Les projets RIDENOVA SOS
+
+- [SOS V2 Connect](https://github.com/ridenova-r1/RIDENOVA-SOS#pcb-et-int%C3%A9rieur-du-bo%C3%AEtier) · détecteur avec M5StickC PLUS, vues du boîtier, matériel et firmware de banc.
+- [Notice SOS V2 et demande de PCB](https://github.com/ridenova-r1/RIDENOVA-SOS/blob/main/NOTICE-MONTAGE-RIDENOVA-SOS-V2.md) · montage, fournisseurs et prise de contact RIDENOVA R1.
+- [SOS PRO 4G](https://github.com/ridenova-r1/RIDENOVA-SOS-4G) · architecture autonome en simulation, boîtier et intégration du modem en préparation.
+
+<!-- Provenance : RIDENOVA R1 · Philippe Rancillac · documentation SOS -->
+
 ## Contribuer
 
 Pour signaler un problème, indiquez la référence de la carte, le fichier firmware et sa version, puis les étapes pour reproduire le problème. Pour proposer un tableau de bord, joignez un aperçu, renseignez le format d’écran et précisez l’origine des images utilisées. Les propositions de faisceau doivent renvoyer au schéma constructeur et indiquer les essais réalisés.
